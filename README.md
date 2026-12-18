@@ -1,23 +1,20 @@
-# Happy Birthday Vaishnavi 🎂
+# Happy Birthday Vaishnavi 🌻
 
-A simple, colorful birthday surprise website made with HTML, CSS and JavaScript.
+A sunflower-themed birthday surprise website with an MP3 music player.
 
 ## Run the website
 1. Extract the ZIP file.
-2. Open `index.html` in your browser.
-3. Click **Open your surprise** and enjoy the birthday experience.
+2. Keep all four project files in the same folder.
+3. Open `index.html` in a browser.
+4. Click **Open your surprise**, then click **Play music**.
 
-## Website flow
-Welcome → Birthday cake → Personal message → Interactive gift → Final surprise.
-
-## Customize
-- Edit the birthday text and name in `index.html`.
-- Change colors, layout and animations in `style.css`.
-- Change interactions and the generated background melody in `script.js`.
-
-No installation, server, API key or external music file is required.
+## Music
+The website plays `birthday.mp3` from the project folder. The music loops continuously. Use the Play/Pause button to control it.
 
 ## Project files
-- `index.html` — website content
-- `style.css` — design and animations
-- `script.js` — interactions and navigation
+- `index.html` — website content and screens
+- `style.css` — sunflower theme and animations
+- `script.js` — navigation, confetti, gift interaction and music controls
+- `birthday.mp3` — supplied birthday music
+
+For reliable playback after sharing or hosting the website, upload the complete folder and keep the MP3 in the same directory as `index.html`.
