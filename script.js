@@ -80,7 +80,6 @@ function updateMusicButton(isPlaying) {
     musicButton.setAttribute("aria-pressed", String(isPlaying));
 }
 
-
 musicButton.addEventListener("click", async () => {
     if (music.paused) {
         try {
